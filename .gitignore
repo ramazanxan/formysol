@@ -1,0 +1,7 @@
+node_modules/
+dist/
+graphify-out/
+.claude/
+# личное фото не публикуем
+photo/*
+!photo/.gitkeep

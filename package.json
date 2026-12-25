@@ -1,0 +1,17 @@
+{
+  "name": "soledad",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bake": "node tools/bake.mjs",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --serve"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya": "^6.0.0",
+    "@fontsource/marck-script": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  }
+}
